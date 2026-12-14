@@ -1,0 +1,12 @@
+docs/*.pdf
+docs/rps/
+referensi/
+.agents/
+konteks.txt
+cek_scene.py
+__pycache__/
+*.pyc
+*.asv
+slprj/
+*.slxc
+arsip/

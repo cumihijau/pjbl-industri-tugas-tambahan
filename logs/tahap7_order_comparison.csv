@@ -1,0 +1,4 @@
+label,urutan,sukses,total,rata2_s,total_s,max_galat_mm,max_ori_deg
+Urutan_123_awal,/Balok1->/Balok2->/Balok3,3,3,32.333,97.0,0.549,0.27
+Urutan_213_terdekat_kanan,/Balok2->/Balok1->/Balok3,3,3,32.3,96.9,0.632,0.05
+Urutan_231_bolak_balik,/Balok2->/Balok3->/Balok1,3,3,32.3,96.9,0.722,0.13

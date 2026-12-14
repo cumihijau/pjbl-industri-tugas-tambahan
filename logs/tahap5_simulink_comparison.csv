@@ -1,0 +1,13 @@
+segmen,sendi,delta_deg,rmse_deg,max_err_deg
+MoveJ_quintic_to_B2_yaw,motor1,70.821,0.02351,0.05356
+MoveJ_quintic_to_B2_yaw,motor2,0.043,0.02264,0.0235
+MoveJ_quintic_to_B2_yaw,motor3,0.015,0.01521,0.016
+MoveJ_quintic_to_B2_app,motor1,0,0,0
+MoveJ_quintic_to_B2_app,motor2,10.806,0.03027,0.03838
+MoveJ_quintic_to_B2_app,motor3,31.797,0.40024,0.94977
+MoveL_quintic_down,motor1,0,0,0
+MoveL_quintic_down,motor2,17.094,0.03745,0.05349
+MoveL_quintic_down,motor3,19.549,0.01603,0.03276
+MoveJ_quintic_to_Drop,motor1,70.821,0.02351,0.05356
+MoveJ_quintic_to_Drop,motor2,0.216,0.02291,0.02443
+MoveJ_quintic_to_Drop,motor3,7.51,0.03643,0.07831
