@@ -43,19 +43,69 @@ pjbl-robot-industri/
 ```
 
 ## Cara Menjalankan
-1. Buka **CoppeliaSim EDU** dan load scene sesuai soal yang ingin dijalankan (pastikan simulasi dalam keadaan berhenti atau sesuai petunjuk skrip).
-2. Jalankan dari folder root proyek:
 
-```powershell
-# Soal 1 — Pick and Place (Dobot Magician)
-python mainsoal1.py
+### 1. Persiapan Awal
+1. Masuk ke folder proyek dan instal dependensi Python:
+   ```powershell
+   cd D:\sim-project
+   pip install -r requirements.txt
+   ```
+2. Buka **CoppeliaSim EDU 4.10.0** (pastikan ZMQ Remote API aktif di `127.0.0.1:23000`).
 
-# Soal 2 — Obstacle Avoidance (Pioneer P3DX, APF + Bug2)
-python mainsoal2.py
+---
 
-# Soal 3 — Sorting Robot (Dobot + Conveyor + Vision Sensor)
-python mainsoal3.py
+### 2. Menjalankan Simulasi Python & MATLAB/Simulink per Soal
 
-# Soal 4 — Robot Pengambil Sampah (KUKA youBot)
-python mainsoal4.py --route 2opt
-```
+#### Soal 1 — Pick and Place (Dobot Magician)
+- **Scene CoppeliaSim:** buka `scenes/soal1/soal1_scene.ttt`
+- **Jalankan Python:**
+  ```powershell
+  python mainsoal1.py
+  ```
+- **Jalankan MATLAB/Simulink:**
+  Buka MATLAB di `D:\sim-project\matlab`, lalu jalankan:
+  ```matlab
+  run('dobot_servo_simulink.m')
+  run('generate_report_plots.m')
+  ```
+
+#### Soal 2 — Obstacle Avoidance (Pioneer P3DX, APF + Bug2)
+- **Scene CoppeliaSim:** buka `scenes/soal2/soal2_scene.ttt`
+- **Jalankan Python:**
+  ```powershell
+  python mainsoal2.py
+  # Benchmark 10 skenario:
+  python src\soal2\stage7_benchmark.py
+  ```
+- **Jalankan MATLAB/Simulink:**
+  Buka MATLAB di `D:\sim-project\matlab\soal2`, lalu jalankan:
+  ```matlab
+  run('p3dx_unicycle_simulink.m')
+  run('plot_tahap7.m')
+  ```
+
+#### Soal 3 — Sorting Robot (Dobot + Conveyor + Vision Sensor)
+- **Scene CoppeliaSim:** buka `scenes/soal3/tugas3.ttt`
+- **Jalankan Python:**
+  ```powershell
+  python mainsoal3.py
+  ```
+- **Jalankan MATLAB/Simulink:**
+  Buka MATLAB di `D:\sim-project\matlab\soal3`, lalu jalankan:
+  ```matlab
+  run('build_and_run_soal3.m')
+  ```
+
+#### Soal 4 — Robot Pengambil Sampah (KUKA youBot)
+- **Scene CoppeliaSim:** buka `scenes/soal4/soal4_trash_collector.ttt`
+- **Jalankan Python:**
+  ```powershell
+  python mainsoal4.py --route 2opt
+  # Opsi lain: --route nn | --holonomic-test | --self-test
+  ```
+- **Jalankan MATLAB/Simulink:**
+  Buka MATLAB di `D:\sim-project\matlab\soal4`, lalu jalankan:
+  ```matlab
+  run('build_and_run_soal4.m')
+  ```
+
