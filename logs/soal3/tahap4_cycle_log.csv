@@ -1,0 +1,4 @@
+idx,block,true_label,pred_label,dist_to_bowl_m,cycle_time_s,success
+1,Block_Red_1,Red,Red,0.0540,17.77,1
+2,Block_Green_1,Green,Unknown,0.2307,29.44,0
+3,Block_Blue_1,Blue,Unknown,0.4891,31.25,0

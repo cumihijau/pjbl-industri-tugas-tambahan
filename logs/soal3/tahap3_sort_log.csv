@@ -1,0 +1,4 @@
+block,true_label,pred_label,r,g,b,dist_to_bowl_m,success
+Block_Red_1,Red,Red,255.0,23.0,23.0,0.3250,0
+Block_Green_1,Green,Green,23.0,255.0,23.0,0.4810,0
+Block_Blue_1,Blue,Blue,23.0,23.0,255.0,0.3334,0
